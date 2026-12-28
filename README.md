@@ -409,7 +409,7 @@ relevant slicers, KPI cards, charts and an insights panel.
 registration activity, company status and leading industries.
 
 ![Company Overview dashboard
-screenshot](screenshots/01-company-overview.png)
+screenshot]("C:\Users\Lenovo\Desktop\Screenshots\Page1_Overview.png")
 
 **Displayed KPIs**
 
