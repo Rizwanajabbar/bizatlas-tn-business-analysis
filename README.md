@@ -434,8 +434,9 @@ Trading and Community & Social Services.
 **Purpose:** Understand when companies were registered and compare
 annual, decade-wise and month-wise patterns.
 
-![Registration Trends dashboard
-screenshot](screenshots/02-registration-trends.png)
+### Page 1 – Company Overview
+
+![Company Overview Dashboard](Screenshot/Page1_Overview.png)
 
 **Displayed KPIs**
 
