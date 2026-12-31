@@ -408,8 +408,9 @@ relevant slicers, KPI cards, charts and an insights panel.
 **Purpose:** A high-level view of company count, active share,
 registration activity, company status and leading industries.
 
-![Company Overview dashboard
-screenshot]("C:\Users\Lenovo\Desktop\Screenshots\Page1_Overview.png")
+### Page 1 – Company Overview
+
+![Company Overview](./Screenshot/Page1_Overview.png)
 
 **Displayed KPIs**
 
