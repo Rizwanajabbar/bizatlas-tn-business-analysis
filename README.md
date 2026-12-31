@@ -435,9 +435,9 @@ Trading and Community & Social Services.
 **Purpose:** Understand when companies were registered and compare
 annual, decade-wise and month-wise patterns.
 
-### Page 1 – Company Overview
 
-![Company Overview Dashboard](Screenshot/Page1_Overview.png)
+
+![Registration Trends](./Screenshot/Page2_Registration_Trends.png)
 
 **Displayed KPIs**
 
@@ -464,8 +464,7 @@ displayed.
 **Purpose:** Compare authorised and paid-up capital, capital-size bands
 and industry distribution.
 
-![Capital and Industry dashboard
-screenshot](screenshots/03-capital-and-industry.png)
+![Capital & Industry](./Screenshot/Page3_Capital_Industry.png)
 
 **Displayed KPIs**
 
@@ -493,8 +492,7 @@ companies among the displayed capital categories.
 **Purpose:** Explore company status, legal class, listing status,
 foreign-company records and incomplete category information.
 
-![Status and Structure dashboard
-screenshot](screenshots/04-status-and-structure.png)
+![Status & Structure](./Screenshot/Page4_Status_Structure.png)
 
 **Displayed KPIs**
 
